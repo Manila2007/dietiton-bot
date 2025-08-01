@@ -157,3 +157,4 @@ func calculateMacros(u *User) (protein, fat, carbs int) {
 	carbs = carbsCals / 4
 	return
 }
+
